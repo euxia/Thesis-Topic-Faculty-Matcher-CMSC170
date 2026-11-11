@@ -1,0 +1,54 @@
+{
+  "python": "3.11.1",
+  "numpy": "2.4.4",
+  "tk": 8.6,
+  "training_documents": 21,
+  "same_model_for_all_searches": true,
+  "source_files_unchanged": true,
+  "demonstrations_not_accuracy_benchmarks": [
+    {
+      "query": "Papaya fruit maturity classification using image processing",
+      "elapsed_seconds_including_gui_poll": 0.06788,
+      "ranking": [
+        {
+          "faculty_id": "F001",
+          "faculty_name": "Cinmayii Manliguez",
+          "relative_score": 0.7363687615746144
+        },
+        {
+          "faculty_id": "F003",
+          "faculty_name": "Armacheska Mesa Satina",
+          "relative_score": 0.2636312384253857
+        }
+      ]
+    },
+    {
+      "query": "Gamified introductory programming platform",
+      "elapsed_seconds_including_gui_poll": 0.047359,
+      "ranking": [
+        {
+          "faculty_id": "F005",
+          "faculty_name": "Miguel Carlo S. Guillermo",
+          "relative_score": 1.0
+        }
+      ]
+    },
+    {
+      "query": "Community infrastructure location optimization",
+      "elapsed_seconds_including_gui_poll": 0.045677,
+      "ranking": [
+        {
+          "faculty_id": "F004",
+          "faculty_name": "Ritchie Mae Gamot",
+          "relative_score": 0.5915838944358436
+        },
+        {
+          "faculty_id": "F002",
+          "faculty_name": "Jon Henly Santillan",
+          "relative_score": 0.4084161055641564
+        }
+      ]
+    }
+  ],
+  "gui_preview": "reports/mvp_preview.png"
+}
