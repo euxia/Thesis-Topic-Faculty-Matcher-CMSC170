@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "source_hashes": {
+    "dataset.json": "bc70b108cf8b921209c9f8508f78d83bf15425d8cb5afbae5029682b247295b7",
+    "faculty_corpus.csv": "4d8d9f66cbd93fe7a92cae5628b0fe8932ddb48676796179b9f2f98d37a14e67",
+    "model_documents_deduped.csv": "5e1c8f0b39439f4629b3992a0c90895d29e92bc27c0cb507dbb40ad83286080e"
+  },
+  "partitions": {
+    "train": [
+      "R-F001-003",
+      "R-F001-004",
+      "R-F001-006",
+      "R-F001-010",
+      "R-F001-012",
+      "R-F002-002",
+      "R-F003-002",
+      "R-F003-005",
+      "R-F004-005",
+      "R-F004-009",
+      "R-F004-011",
+      "R-F004-012",
+      "R-F004-013",
+      "R-F006-004",
+      "R-F006-006",
+      "S-JHS-001",
+      "S-MCG-001",
+      "S-MCG-002",
+      "S-MCG-003",
+      "S-MCG-004",
+      "S-MCG-005"
+    ],
+    "validation": [
+      "R-F001-007",
+      "R-F001-013",
+      "R-F003-007",
+      "R-F004-004",
+      "R-F006-003"
+    ],
+    "test": [
+      "R-F001-001",
+      "R-F001-002",
+      "R-F001-005",
+      "R-F002-003",
+      "R-F003-001",
+      "R-F003-009",
+      "R-F004-002",
+      "R-F004-006",
+      "R-F004-008",
+      "R-F006-005"
+    ]
+  },
+  "excluded": [
+    {
+      "record_id": "R-F001-008",
+      "work_id": "W008",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F003-003",
+      "work_id": "W008",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F006-002",
+      "work_id": "W008",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F001-009",
+      "work_id": "W009",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F002-001",
+      "work_id": "W009",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F006-001",
+      "work_id": "W009",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F001-011",
+      "work_id": "W011",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F004-003",
+      "work_id": "W011",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F002-004",
+      "work_id": "W016",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F004-007",
+      "work_id": "W016",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F003-004",
+      "work_id": "W019",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F004-001",
+      "work_id": "W019",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F003-006",
+      "work_id": "W021",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F006-007",
+      "work_id": "W021",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F004-010",
+      "work_id": "W030",
+      "reason": "multiple faculty labels"
+    },
+    {
+      "record_id": "R-F006-008",
+      "work_id": "W030",
+      "reason": "multiple faculty labels"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "faculty_count": 6,
+  "full_corpus_rows": 54,
+  "model_rows": 52,
+  "synthetic_model_rows": 6,
+  "partition_counts": {
+    "train": 21,
+    "validation": 5,
+    "test": 10
+  },
+  "excluded_rows": 16,
+  "training_support": {
+    "F001": 5,
+    "F002": 2,
+    "F003": 2,
+    "F004": 5,
+    "F005": 5,
+    "F006": 2
+  },
+  "warnings": [
+    "R-F001-001: direct source URL unavailable.",
+    "R-F001-002: direct source URL unavailable.",
+    "R-F001-003: direct source URL unavailable.",
+    "R-F001-004: direct source URL unavailable.",
+    "R-F001-005: direct source URL unavailable.",
+    "R-F001-006: direct source URL unavailable.",
+    "R-F001-007: direct source URL unavailable.",
+    "R-F001-008: direct source URL unavailable.",
+    "R-F001-008: Publication year differs from the 2018 year supplied for other profile listings of this work.",
+    "R-F001-009: direct source URL unavailable.",
+    "R-F001-009: 2017 listed here; 2018 listed in Jon profile.",
+    "R-F001-010: direct source URL unavailable.",
+    "R-F001-011: direct source URL unavailable.",
+    "R-F001-011: Related title listed under Ritchie Mae Gamot with a 2006 year; needs bibliographic reconciliation.",
+    "R-F001-012: direct source URL unavailable.",
+    "R-F001-013: direct source URL unavailable.",
+    "R-F002-001: Publication year differs across supplied profile listings (2017 vs 2018).",
+    "R-F003-008: Appears to be a duplicate listing of the Puyat durian article under the same faculty; verify before retaining both as independent training examples.",
+    "R-F004-003: Title is shortened relative to the 2017 listing in Cinmayii Manliguez profile; 2006 year supplied here. Needs verification.",
+    "R-F004-010: Another profile lists this title with year 2017.",
+    "R-F006-008: Another supplied profile lists the same title with year 2020.",
+    "R-F006-009: Duplicate/alternate listing of the capacitated vehicle routing work within same profile.",
+    "S-JHS-001: direct source URL unavailable.",
+    "S-JHS-001: Fictional example generated from stated research interests; must never be cited as an actual publication or used as ground truth in evaluation.",
+    "S-MCG-001: direct source URL unavailable.",
+    "S-MCG-001: Fictional example generated from stated research interests; must never be cited as an actual publication or used as ground truth in evaluation.",
+    "S-MCG-002: direct source URL unavailable.",
+    "S-MCG-002: Fictional example generated from stated research interests; must never be cited as an actual publication or used as ground truth in evaluation.",
+    "S-MCG-003: direct source URL unavailable.",
+    "S-MCG-003: Fictional example generated from stated research interests; must never be cited as an actual publication or used as ground truth in evaluation.",
+    "S-MCG-004: direct source URL unavailable.",
+    "S-MCG-004: Fictional example generated from stated research interests; must never be cited as an actual publication or used as ground truth in evaluation.",
+    "S-MCG-005: direct source URL unavailable.",
+    "S-MCG-005: Fictional example generated from stated research interests; must never be cited as an actual publication or used as ground truth in evaluation.",
+    "F004: stated interests unavailable."
+  ],
+  "source_hashes": {
+    "dataset.json": "bc70b108cf8b921209c9f8508f78d83bf15425d8cb5afbae5029682b247295b7",
+    "faculty_corpus.csv": "4d8d9f66cbd93fe7a92cae5628b0fe8932ddb48676796179b9f2f98d37a14e67",
+    "model_documents_deduped.csv": "5e1c8f0b39439f4629b3992a0c90895d29e92bc27c0cb507dbb40ad83286080e"
+  }
+}
