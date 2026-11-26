@@ -58,7 +58,10 @@ def load_dataset(directory=DEFAULT_DATASET):
     hashes = {}
     try:
         for filename in filenames:
-            hashes[filename] = hashlib.sha256((directory / filename).read_bytes()).hexdigest()
+            # Normalize line endings so Git's CRLF/LF conversion on checkout
+            # does not change the hash of otherwise identical content.
+            content = (directory / filename).read_bytes().replace(b"\r\n", b"\n")
+            hashes[filename] = hashlib.sha256(content).hexdigest()
         with (directory / "dataset.json").open(encoding="utf-8-sig") as stream:
             payload = json.load(stream)
         tables = {}

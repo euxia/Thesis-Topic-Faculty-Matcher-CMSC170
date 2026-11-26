@@ -1,0 +1,10 @@
+# Store text files with LF line endings in the repository.
+* text=auto
+
+# Dataset inputs and generated split files are hashed and compared byte-for-byte,
+# so always check them out with LF line endings, whatever the OS or core.autocrlf.
+dataset/** text eol=lf
+data/processed/*.json text eol=lf
+
+# Binary files
+*.png binary
