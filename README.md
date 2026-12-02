@@ -3,9 +3,6 @@
 A local Python desktop application that recommends faculty advisers for a thesis topic. Enter a thesis title (and optionally a short description), and it returns a ranked list of faculty whose published research is most similar, with the shared terms and supporting papers that explain each match.
 
 The pipeline is implemented by us: custom text preprocessing, TF-IDF, cosine similarity, and distance-weighted k-nearest neighbors (k-NN). No scikit-learn, NLP library, external AI service, or network connection is used. NumPy is used only for array arithmetic.
-
-CMSC 170 final project. Deniel (euxia) collected and cleaned the dataset and built the data pipeline and TF-IDF; Maakkkuu built the cosine similarity, k-NN ranking, desktop interface, and evaluation.
-
 ## Setup and launch
 
 Requires Python 3.10 or later with Tcl/Tk support. Developed and checked on Windows with Python 3.11, Tk 8.6, and NumPy 2.4.4.
