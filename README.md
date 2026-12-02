@@ -74,6 +74,31 @@ Missing source links, incomplete abstracts and conflicting publication details r
 
 The parameters are untuned MVP defaults. No scikit-learn or NLP library implements the main pipeline. Core modules do not depend on Tkinter; the UI uses a single background job at a time and updates widgets only on the main thread.
 
+## Reproduce the evaluation
+
+From the project folder, with the same interpreter used above:
+
+```powershell
+.\.venv\Scripts\python.exe -m src.evaluate
+```
+
+This fits the model on the 21 training documents, then queries it with every held-out paper (10 test, 5 validation), once with title + abstract and once with the title only. The true label is the paper's author. It compares k-NN against a keyword baseline and prints a summary table. It also writes `reports/evaluation_results.json` with top-1 accuracy, top-3 hit rate, mean reciprocal rank (MRR), the number of queries with no answer, confusion matrices, every individual case, and the edge-case queries. A query with no answer counts as wrong. Use `--output PATH` to write the JSON somewhere else.
+
+The keyword baseline ranks each faculty member by the number of distinct query words that appear anywhere in their training papers (lower-cased, stopwords removed, no stemming, no weighting, no similarity measure, ties broken by faculty ID).
+
+The evaluation is deterministic: the split is fixed by `data/processed/split_manifest.json` (seed 42) and nothing is random at query time, so re-running it gives the same numbers as `reports/evaluation_results.json`:
+
+| Query set (n) | System | Top-1 | Top-3 | MRR | No answer |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Test, title + abstract (10) | k-NN | 0.60 | 0.80 | 0.68 | 0 |
+| | Keyword baseline | 0.50 | 0.80 | 0.68 | 0 |
+| Test, title only (10) | k-NN | 0.50 | 0.70 | 0.58 | 1 |
+| | Keyword baseline | 0.40 | 0.70 | 0.57 | 1 |
+| Validation, title + abstract (5) | k-NN | 0.40 | 0.60 | 0.50 | 1 |
+| | Keyword baseline | 0.60 | 0.60 | 0.65 | 1 |
+| Validation, title only (5) | k-NN | 0.40 | 0.40 | 0.40 | 2 |
+| | Keyword baseline | 0.40 | 0.40 | 0.45 | 2 |
+
 ## Tests
 
 The suite uses Python's standard-library `unittest`, so no additional test package is required:
@@ -86,8 +111,8 @@ Tests cover hand-calculated TF-IDF and weighted votes, exact matches, zero vecto
 
 ## Structure and remaining work
 
-`src/data_loader.py` and `splits.py` prepare data; `preprocessing.py`, `tfidf.py`, and `knn.py` implement the algorithms; `explanations.py` assembles evidence; `model.py` exposes the reusable matcher; `gui.py` and `app.py` provide the desktop interface.
+`src/data_loader.py` and `splits.py` prepare data; `preprocessing.py`, `tfidf.py`, and `knn.py` implement the algorithms; `explanations.py` assembles evidence; `model.py` exposes the reusable matcher; `gui.py` and `app.py` provide the desktop interface; `evaluate.py` reproduces the held-out evaluation and the keyword baseline.
 
-This completes the functional MVP, not the full course-project evaluation. The following remain mandatory after the MVP: keyword and scikit-learn baselines, bigram/`k` tuning, reviewed evaluation topics, top-1/top-3/MRR and confusion-matrix reports, failure analysis, versioned model save/load, and final report/demo documentation. Each application launch currently fits a fresh in-memory model; searches within the window do not refit.
+The `reports/` folder holds the evaluation results (`evaluation_results.json`) and the MVP smoke check and screenshot.
 
-See `PROJECT_SPECIFICATION.md`, `IMPLEMENTATION_PLAN.md`, and `MVP_IMPLEMENTATION_PLAN.md` for the requirements and roadmap.
+Not done, and left as future work: tuning `k` and adding bigrams on the validation set, replacing synthetic documents with real publications, and a semantic layer (word or sentence embeddings) so synonyms can match. Each application launch fits a fresh in-memory model; searches within the window do not refit.
